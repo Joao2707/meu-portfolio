@@ -1,0 +1,993 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+  
+    font-family:Arial, Helvetica, sans-serif; 
+    color:white;
+
+    background-color: #050914;
+    background-image: url("../img/fundo-tecnologico.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+    
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+
+    padding: 20px 8%;
+    background: #0f172a;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 6%;
+
+    background: rgba(5, 9, 20, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid rgba(249, 115, 22, 0.25);
+
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 27px;
+    font-weight: bold;
+    color:#f97316;
+    white-space: nowrap;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+
+    font-weight: 500;
+    font-size: 16px;
+
+    padding: 8px 15px;
+
+    border: 2px solid #ff7a00;
+    border-radius: 8px;
+
+    transition: all 0.3s ease;
+}
+
+.menu a:hover{
+    background: #ff7a00;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.menu a.projetos-menu {
+    background: #ff7a00;
+    color: white;
+}
+
+.hero-content{
+    max-width: 700px;
+}
+
+.hello{
+    font-size:20px;
+    color:#94a3b8;
+    margin-bottom: 10px;
+}
+
+.hero h1{
+    font-size:64px;
+    margin-bottom: 10px;
+}
+
+.hero h2{
+    font-size:32px;
+    color:#f97316;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding: 15px 35px;
+    background: #f97316;
+    color:white;
+    text-decoration:none;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: translateY(-3px);
+    background: #ea580c;
+}
+
+/* ==============================
+    HERO
+============================== */
+
+.hero{
+    width: 100%;
+    min-height: 90vh;
+
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 110px 10% 0;
+
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin:15px 0;
+}
+
+.hero-text h2{
+    color:#ff7a00;
+    font-size:45px;
+    margin-bottom: 20px;
+}
+
+.tecnologias{
+    font-size:24px;
+    color: #cfcfcf;
+}
+
+.botoes{
+    margin-top: 40px;
+}
+
+.btn{
+    background:#ff7a00;
+    color:white;
+    text-decoration:none;
+    padding: 15px 35px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.btn-cv{
+    border: 2px solid #ff7a00;
+    color:#ff7a00;
+    text-decoration:none;
+    padding: 15px 35px;
+    border-radius:10px;
+}
+
+.hero-image{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img{
+    width: 300px;
+    border-radius: 15px;
+    border:5px solid #ff7a00;
+    box-shadow: 0 0 40px rgba(255,122,0,.35);
+    transition:.4s;
+}
+
+.hero-image img:hover{
+    transform:scale(1.05);
+}
+
+/* PROJETOS */
+
+.projeto {
+    padding: 100px 10%;
+    background-color: #0f172a;
+}
+
+.projeto-titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.projeto-titulo p {
+    color: #ff7a00;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.projeto-titulo h2 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.projeto-titulo span {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+/* CONTAINER DOS CARDS */
+
+.projetos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 380px));
+    justify-content: center;
+    gap: 30px;
+}
+
+/* CARD */
+
+.projeto-card {
+    background-color: #111827;
+    border: 1px solid #243047;
+    border-radius: 15px;
+    padding: 30px;
+
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.projeto-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff7a00;
+}
+
+/* TÍTULO DO PROJETO */
+
+.projeto-card h3 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* DESCRIÇÃO */
+
+.projeto-card p {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.descricao-hero {
+    font-size: 22px;
+    color: #cbd5e1;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+/* TECNOLOGIAS */
+
+.tecnologias-projeto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.tecnologias-projeto span {
+    color: #ff7a00;
+    border: 1px solid #ff7a00;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* BOTÃO */
+
+.btn-projeto {
+    display: inline-block;
+
+    background-color: #ff7a00;
+    color: white;
+
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-projeto:hover {
+    background-color: #ff8c26;
+}
+
+/* ImagemSurf */
+.projeto-imagem {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* SOBRE MIM */
+.sobre {
+    padding: 100px 10%;
+    background-color: transparent;
+}
+
+.sobre-titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.sobre-titulo p {
+    color: #ff7a00;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.sobre-titulo h2 {
+    color: white;
+    font-size: 40px;
+}
+
+/* CONTEÚDO */
+.sobre-conteudo {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+/* TEXTO */
+.sobre-texto {
+    background-color: #111827;
+    border: 1px solid #243047;
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.sobre-texto h3 {
+    color: #ff7a00;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* TECNOLOGIAS */
+.sobre-skills {
+    background-color: #111827;
+    border: 1px solid #243047;
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.sobre-skills h3 {
+    color: white;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ff7a00;
+    border: 1px solid #ff7a00;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills span img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.skills span:hover {
+    background-color: #ff7a00;
+    color: white;
+}
+
+/* CERTIFICADOS */
+.certificados {
+    padding: 100px 10%;
+    background-color: transparent;
+}
+
+.certificados-titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.certificados-titulo p {
+    color: #ff7a00;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.certificados-titulo h2 {
+    color: white;
+    font-size: 40px;
+}
+
+/* CONTAINER */
+.certificados-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.certificado-card {
+    width: 380px;
+    background-color: #111827;
+    border: 1px solid #243047;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.certificado-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff7a00;
+}
+
+/* IMAGEM */
+.certificado-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background-color: #ffffff;
+    display: block;
+    padding: 10px;
+}
+
+/* INFORMAÇÕES */
+.certificado-info {
+    padding: 25px;
+}
+
+.certificado-info h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.certificado-info p {
+    color: #cbd5e1;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* CONTEÚDO DO PROJETO */
+
+.projeto-conteudo {
+    padding: 25px;
+}
+
+/* AJUSTE DO CARD */
+
+.projeto-card {
+    background-color: #111827;
+    border: 1px solid #243047;
+    border-radius: 15px;
+    padding: 0;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* IMAGEM DO PROJETO */
+
+.projeto-imagem {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 0;
+}
+
+/* BOTÕES DO PROJETO */
+
+.projeto-botoes {
+    display: flex;
+    gap: 12px;
+}
+
+/* BOTÃO GITHUB */
+
+.btn-github {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid #ff7a00;
+    border-radius: 8px;
+    color: #ff7a00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-github:hover {
+    background-color: #ff7a00;
+    color: white;
+}
+
+/* CONTATO */
+
+.contato {
+    padding: 100px 10%;
+    background-color: transparent;
+}
+
+.contato-titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contato-titulo p {
+    color: #ff7a00;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.contato-titulo h2 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contato-titulo span {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+/* CONTAINER DOS CONTATOS */
+
+.contato-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* CARD DE CONTATO */
+
+.contato-card {
+    background-color: #111827;
+    border: 1px solid #243047;
+    border-radius: 15px;
+    padding: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.contato-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff7a00;
+}
+
+/* TÍTULO */
+
+.contato-card h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* DESCRIÇÃO */
+
+.contato-card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* CATEGORIAS DOS CERTIFICADOS */
+
+.categoria-certificados {
+    margin-bottom: 120px;
+}
+
+/* MODAL DE CERTIFICADOS */
+
+.modal-certificados {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+/* MODAL ATIVO */
+
+.modal-certificados.ativo {
+    display: flex;
+}
+
+/* CONTEÚDO DA JANELA */
+
+.modal-conteudo {
+    position: relative;
+
+    width: 90%;
+    max-width: 850px;
+
+    background: #111827;
+
+    border: 1px solid #243047;
+
+    border-radius: 20px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    animation: aparecerModal 0.3s ease;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecerModal {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* BOTÃO FECHAR */
+
+.fechar-modal {
+    position: absolute;
+
+    top: 15px;
+    right: 20px;
+
+    background: none;
+
+    border: none;
+
+    color: white;
+
+    font-size: 35px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.fechar-modal:hover {
+    color: #ff7a00;
+}
+
+/* TÍTULO */
+
+.modal-conteudo > p {
+    color: #ff7a00;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.modal-conteudo h2 {
+    font-size: 35px;
+
+    margin-bottom: 40px;
+}
+
+/* OPÇÕES */
+
+.opcoes-certificados {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+/* CARD DAS OPÇÕES */
+
+.opcoes-certificado {
+
+    background: #0f172a;
+
+    border: 1px solid #243047;
+
+    border-radius: 15px;
+
+    padding: 35px 25px;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-family: Arial, Arial, Helvetica, sans-serif;
+}
+
+.opcoes-certificado:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #ff7a00;
+
+}
+
+/* ÍCONE */
+
+.icone {
+
+    display: block;
+
+    font-size: 45px;
+
+    margin-bottom: 15px;
+
+}
+
+/* TÍTULO DO CARD */
+
+.opcoes-certificado h3 {
+    
+    font-size: 24px;
+
+    margin-bottom: 12px;
+
+}
+
+/* TEXTO */
+
+.opcoes-certificado p {
+
+    color: #cbd5e1;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 650px) {
+
+    .modal-conteudo {
+
+        padding: 40px 20px;
+
+    }
+
+    .opcoes-certificados {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .modal-conteudo h2 {
+
+        font-size: 28px;
+        
+    }
+}
+
+.skills-redes {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #243047;
+}
+
+.skills-redes h3 {
+    color: white;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+
+/* CONTEÚDO ACIMA DO FUNDO */
+
+.hero,
+.projetos,
+.sobre,
+.certificados,
+.contato {
+    position: relative;
+    z-index: 1;
+}
+
+/* CABEÇALHO FIXO NO TOPO */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* SEÇÕES TRANSPARENTES */
+
+.projetos,
+.sobre,
+.certificados,
+.contato {
+    background-color: transparent !important;
+}
+
+/* Evita que o cabeçalho cubra os títulos */
+#inicio,
+#sobre,
+#projetos,
+#contatos,
+#certificados {
+    scroll-margin-top: 90px;
+}
+
+/* FORMAÇÃO TÉCNICA - DIPLOMA SEPARADO */
+
+.formacao-tecnica {
+    padding: 90px 10%;
+    background-color: transparent;
+    position: relative;
+    z-index: 1;
+    scroll-margin-top: 100px;
+}
+
+.formacao-tecnica .certificados-titulo {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.formacao-tecnica .certificados-titulo p {
+    color: #ff7a00;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.formacao-tecnica .certificados-titulo h2 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.formacao-tecnica .certificados-titulo span {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.formacao-container {
+    display: flex;
+    justify-content: center;
+}
+
+.formacao-card {
+    width: 100%;
+    max-width: 950px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    background: #111827;
+    border: 1px solid #243047;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.formacao-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff7a00;
+}
+
+.formacao-imagem {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.formacao-imagem img {
+    width: 100%;
+    max-height: 340px;
+    display: block;
+    object-fit: contain;
+}
+
+.formacao-info h3 {
+    color: white;
+    font-size: 25px;
+    line-height: 1.4;
+    margin: 15px 0;
+}
+
+.formacao-etiqueta {
+    color: #ff7a00;
+    font-weight: bold;
+}
+
+.formacao-info p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn-diploma {
+    display: inline-block;
+    background: #ff7a00;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-diploma:hover {
+    background: #ea580c;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 750px) {
+    .formacao-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .formacao-tecnica .certificados-titulo h2 {
+        font-size: 30px;
+    }
+
+    .formacao-info h3 {
+        font-size: 22px;
+    }
+}
