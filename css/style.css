@@ -991,3 +991,245 @@ body{
         font-size: 22px;
     }
 }
+
+/* RESPONSIVIDADE PARA CELULARES */
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 7px 10px;
+        border-width: 1px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 70px 20px 60px;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hello {
+        font-size: 18px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+        margin: 10px 0 20px;
+    }
+
+    .hero-text h2 {
+        font-size: 30px;
+        line-height: 1,2;
+        margin-bottom: 20px;
+    }
+
+    .tecnologias {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .botoes {
+        margin-top: 30px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 13px 25px;
+        margin-right: 0;
+    }
+
+    .hero-image {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 240px;
+        max-width: 80%;
+    }
+
+    .projetos {
+        padding: 70px 20px;
+    }
+
+    .projeto-titulo h2 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .projeto-titulo span {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .projetos-container {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .projeto-card {
+        width: 100%;
+    }
+
+    .sobre {
+        padding: 70px 20px;
+    }
+
+    .sobre-titulo h2 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .sobre-conteudo {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .sobre-texto,
+    .sobre-skills {
+        padding: 25px;
+    }
+
+    .sobre-texto h3,
+    .sobre-skills h3 {
+        font-size: 22px;
+    }
+
+    .sobre-texto p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .skills {
+        justify-content: center;
+    }
+
+    .skills span {
+        font-size: 13px;
+        padding: 7px 12px;
+    }
+
+    .certificados {
+        padding: 70px 20px;
+    }
+
+    .certificados-titulo h2 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .certificados-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .certidicado-card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .contato {
+        padding: 70px 20px;
+    }
+
+    .contato-titulo h2 {
+        font-size: 32px;
+    }
+
+    .contato-titulo span {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .contato-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-card {
+        padding: 25px;
+    }
+
+    .formacao-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .formacao-tecnica .certificados-titulo h2 {
+        font-size: 30px;
+    }
+
+    .formacao-info h3 {
+        font-size: 22px;
+    }
+
+/* FUNDO NO CELULAR */
+    body {
+        background-attachment: scroll;
+        background-position: center top;
+    }
+}
+
+/* AJUSTTES PARA CELULARES PEQUENOS */
+    @media (max-width: 48opx) {
+        .header {
+            padding: 12px 15px;
+        }
+
+        .menu {
+            gap: 6px;
+        }
+
+        .menu a {
+            font-size: 12px;
+            padding: 6px 8px;
+        }
+
+        .hero {
+            padding: 55px 18px 50px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+        }
+
+        .hero-text h2 {
+            font-size: 27px;
+        }
+
+        .tecnologias {
+            font-size: 17px;
+        }
+
+        .hero-image img {
+            width: 220px;
+        }
+
+        .projeto-titulo h2,
+        .sobre-titulo h2,
+        .certificados-titulo h2,
+        .contato-titulo h2 {
+            font-size: 28px;
+        }
+    }
